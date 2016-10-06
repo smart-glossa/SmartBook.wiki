@@ -1,5 +1,7 @@
-dog    | bird | cat
+
+ Operation   | Request | Response
 ----|------|----
-foo | foo  | foo
+1. Adduser | foo  | foo
 bar | bar  | bar
-baz | baz  | baz
+baz | baz  | bad
+
