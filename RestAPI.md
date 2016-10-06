@@ -1,4 +1,4 @@
-dog | bird | cat
+dog    | bird | cat
 ----|------|----
 foo | foo  | foo
 bar | bar  | bar
