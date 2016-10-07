@@ -9,5 +9,5 @@
 </table>
  Operation   | Request | Response
 ----|------|----
-1. Adduser | /SmartBook/user?mode=1&Name=selvi&dob=31-02-1991%2023:21:11&userName=saravanan&pass=54&type=employee  | Output:  S:  {"status":1} {"Name":selvi} F: {"message":"Parse  Error Occurs","status":0}
-2. Adduser | /SmartBook/user?mode=1&Name=selvi&dob=31-02-1991%2023:21:11&userName=saravanan&pass=54&type=employee  | Output:  S:  {"status":1} {"Name":selvi} F: {"message":"Parse  Error Occurs","status":0}
+1. Adduser | http://localhost:8080/smartBook/user?operation=1&Name=kumar&dob=01-01-1992&userName=sathish&pass=2003&type=employee  | Output:  S:  {"status":1,"Name":"kumar"}F: {"message":"Parse  Error Occurs","status":0}
+2. Updateuser | http://localhost:8080/smartBook/user?operation=2&userName=sathish&Name=boss&pass=2003&type=employee | Output:  S:  {"status":1}  F: {"message":"Parse  Error Occurs","status":0}
