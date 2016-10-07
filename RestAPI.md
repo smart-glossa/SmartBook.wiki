@@ -16,6 +16,5 @@
 5. GetEmployees|http://localhost:8080/smartBook/user?operation=5&type=employee|Output: S:[{"userName":"sathish","type":"employee","Name":"boss"},{"userName":"saravana","type":"employee","Name":"sathish"}]F:{"message":"Parse  Error Occurs","status":0}
 6. Forget|http://localhost:8080/smartBook/user?operation=6&userName=sathish&pass=2003|Output: S:{"userName":"sathish","status":"welcome to Employees"}F:{"message":"Parse  Error Occurs","status":0}
 7.login:|http://localhost:8080/smartBook/user?operation=7&userName=sathish&pass=2000|Output: S:[{"userName":"sathish","type":"employee"}]F:{"message":"Parse  Error Occurs","status":0}
-8.Deleteuser:|http://localhost:8080/smartBook/user?operation=8&userName=sathish|Output: S:{"status":"success Deleted"}
-F:{"message":"Parse  Error Occurs","status":0}
+8.Deleteuser:|http://localhost:8080/smartBook/user?operation=8&userName=sathish|Output:S:{"status":"success Deleted"}F:{"message":"Parse  Error Occurs","status":0}
 9.DeleteEmployees:|http://localhost:8080/smartBook/user?operation=9&type=Employee|Output:S:{"status":"success Deleted"}F:{"message":"Parse  Error Occurs","status":0}
