@@ -19,4 +19,6 @@ Deleteproject:|http://localhost:8080/smartBook/project?operation=6&projectId=1|O
 Updatestatus.|http://localhost:8080/smartBook/project?operation=7&projectId=3&status=mass|Output: S:{"status":"success updated"} F:{"message":"Parse  Error Occurs","status":0}
 Addmember.|http://localhost:8080/smartBook/member?operation=1&projectId=1&ptitle=smartbook&userName=ajith|Output: S:{"Status":"Success"} F:{"message":"Parse  Error Occurs","status":0}
 Updatemember:|http://localhost:8080/smartBook/member?operation=2&projectId=1&userName=ajith&ptitle=hello%20smartglossa|Output: S:{"Status":"Success Updated"} F:{"message":"Parse  Error Occurs","status":0}
-Getmember:|http://localhost:8080/smartBook/member?operation=5&projectId=1 or http://localhost:8080/smartBook/member?operation=5&userName=ajith|Output: S:{"members":[{"roleId":0,"projectId":1,"userId":"ajith"}],"status":1} F:{"message":"Parse  Error Occurs","status":0}
+Getmember:|http://localhost:8080/smartBook/member?operation=4&projectId=1 or http://localhost:8080/smartBook/member?operation=5&userName=ajith|Output: S:{"members":[{"roleId":0,"projectId":1,"userName":"ajith"}],"status":1} F:{"message":"Parse  Error Occurs","status":0}
+GetAllMembers:|http://localhost:8080/smartBook/member?operation=5|Output: S:{"members":[{"ptitle":"hello smartglossa","userName":"ajith","projectId":1}],"status":1} F:{"message":"Parse  Error Occurs","status":0}
+DeleteMember:|http://localhost:8080/smartBook/member?operation=3&memberId=1&userName=ajith|Output:S:{"status":"success deleted"} F:{"message":"Parse  Error Occurs","status":0}
