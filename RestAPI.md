@@ -13,3 +13,4 @@
 2. Updateuser | http://localhost:8080/smartBook/user?operation=2&userName=sathish&Name=boss&pass=2003&type=employee | Output:  S:  {"status":1}  F: {"message":"Parse  Error Occurs","status":0}
 3. Getuser | http://localhost:8080/smartBook/user?operation=3&userName=sathish| Output:  S:  {"userName":"sathish","type":"employee","userId":1,"Name":"boss"}  F: {"message":"Parse  Error Occurs","status":0}
 4. Getusers|http://localhost:8080/smartBook/user?operation=4|Output: S:[{"userName":"sathish","type":"employee","Name":"boss"},{"userName":"saravana","type":"employee","Name":"sathish"}]F:{"message":"Parse  Error Occurs","status":0}
+5. GetEmployees|http://localhost:8080/smartBook/user?operation=5&type=employee|Output: S:[{"userName":"sathish","type":"employee","Name":"boss"},{"userName":"saravana","type":"employee","Name":"sathish"}]F:{"message":"Parse  Error Occurs","status":0}
